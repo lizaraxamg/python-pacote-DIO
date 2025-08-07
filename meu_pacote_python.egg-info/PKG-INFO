@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: meu_pacote_python
+Version: 0.1.0
+Summary: Um pacote de exemplo para processamento de imagens.
+Author: Seu Nome
+Author-email: seu_email@example.com
+Requires-Dist: Pillow
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary
